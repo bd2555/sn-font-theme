@@ -1,31 +1,16 @@
 /*
-  Standard Notes 用フォント変更テーマ v1.1
-  本文: LINE Seed JP → BIZ UDPゴシック → メイリオ
-  コード: BIZ UDゴシック(等幅)
-  外部通信・JavaScriptなし
+  確認用テスト v-test
+  ・アプリ全体の文字が青 → テーマは読み込まれている
+  ・メモ本文が赤い明朝体 → 本文への指定も効いている
+  確認が終わったら、元の theme.css に戻します
 */
 
-:root {
-  --sn-stylekit-sans-serif-font:
-    "LINE Seed JP", "LINE Seed JP_TTF", "LINE Seed JP_OTF",
-    "BIZ UDPGothic", "Meiryo", sans-serif;
-  --sn-stylekit-editor-font-family:
-    "LINE Seed JP", "LINE Seed JP_TTF", "LINE Seed JP_OTF",
-    "BIZ UDPGothic", "Meiryo", sans-serif;
+body, body * {
+  color: blue !important;
 }
 
-/* Super などの本文:枠だけでなく、中の段落・文字すべてに指定 */
 [contenteditable="true"],
 [contenteditable="true"] * {
-  font-family:
-    "LINE Seed JP", "LINE Seed JP_TTF", "LINE Seed JP_OTF",
-    "BIZ UDPGothic", "Meiryo", sans-serif !important;
-}
-
-/* コード部分は等幅のまま(上の指定より優先される) */
-[contenteditable="true"] code,
-[contenteditable="true"] pre,
-[contenteditable="true"] code *,
-[contenteditable="true"] pre * {
-  font-family: "BIZ UDGothic", Consolas, monospace !important;
+  color: red !important;
+  font-family: "MS Mincho", "Yu Mincho", serif !important;
 }
