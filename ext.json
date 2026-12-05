@@ -3,9 +3,9 @@
   "name": "LINE Seed JP Font",
   "content_type": "SN|Theme",
   "area": "themes",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "本文をLINE Seed JPに、コードをBIZ UDゴシックに変更します。",
-  "url": "https://bd2555.github.io/sn-font-theme/theme.css",
+  "url": "https://bd2555.github.io/sn-font-theme/theme.css?v=2",
   "latest_url": "https://bd2555.github.io/sn-font-theme/ext.json",
   "layerable": true,
   "dock_icon": {
