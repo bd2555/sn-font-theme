@@ -1,5 +1,5 @@
 /*
-  Standard Notes 用フォント変更テーマ
+  Standard Notes 用フォント変更テーマ v1.1
   本文: LINE Seed JP → BIZ UDPゴシック → メイリオ
   コード: BIZ UDゴシック(等幅)
   外部通信・JavaScriptなし
@@ -14,14 +14,15 @@
     "BIZ UDPGothic", "Meiryo", sans-serif;
 }
 
-/* Super などの本文 */
-[contenteditable="true"] {
+/* Super などの本文:枠だけでなく、中の段落・文字すべてに指定 */
+[contenteditable="true"],
+[contenteditable="true"] * {
   font-family:
     "LINE Seed JP", "LINE Seed JP_TTF", "LINE Seed JP_OTF",
     "BIZ UDPGothic", "Meiryo", sans-serif !important;
 }
 
-/* コード部分は等幅のまま */
+/* コード部分は等幅のまま(上の指定より優先される) */
 [contenteditable="true"] code,
 [contenteditable="true"] pre,
 [contenteditable="true"] code *,
