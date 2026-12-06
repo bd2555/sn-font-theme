@@ -1,16 +1,16 @@
 /*
-  Standard Notes 用フォント変更テーマ v1.1
-  本文: LINE Seed JP → BIZ UDPゴシック → メイリオ
+  Standard Notes 用フォント変更テーマ v1.5
+  英字: Open Sans / 日本語: LINE Seed JP → BIZ UDPゴシック → メイリオ
   コード: BIZ UDゴシック(等幅)
   外部通信・JavaScriptなし
 */
 
 :root {
   --sn-stylekit-sans-serif-font:
-    "LINE Seed JP", "LINE Seed JP_TTF", "LINE Seed JP_OTF",
+    "Open Sans", "LINE Seed JP", "LINE Seed JP_TTF", "LINE Seed JP_OTF",
     "BIZ UDPGothic", "Meiryo", sans-serif;
   --sn-stylekit-editor-font-family:
-    "LINE Seed JP", "LINE Seed JP_TTF", "LINE Seed JP_OTF",
+    "Open Sans", "LINE Seed JP", "LINE Seed JP_TTF", "LINE Seed JP_OTF",
     "BIZ UDPGothic", "Meiryo", sans-serif;
 }
 
@@ -18,7 +18,7 @@
 [contenteditable="true"],
 [contenteditable="true"] * {
   font-family:
-    "LINE Seed JP", "LINE Seed JP_TTF", "LINE Seed JP_OTF",
+    "Open Sans", "LINE Seed JP", "LINE Seed JP_TTF", "LINE Seed JP_OTF",
     "BIZ UDPGothic", "Meiryo", sans-serif !important;
 }
 
